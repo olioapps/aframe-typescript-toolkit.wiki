@@ -146,4 +146,4 @@ Locally serve your project to see what you've created. If you were following the
 
 Alternatively, you can run a command like `python -m SimpleHTTPServer 3000` from your root directory and then visit your web browser at http://localhost:3000/src. Using this method , remember you'll have to rebuild your project using `npm build` to see any changes to `index.ts`.
 
-<img src="./assets/new-component.png" alt="red ball and colorless box">
+<img src="https://github.com/olioapps/aframe-typescript-toolkit/blob/master/assets/new-component.png" alt="red ball and colorless box">
